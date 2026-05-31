@@ -51,6 +51,7 @@ describe("ChatPanel", () => {
       <ChatPanel
         messages={messages}
         myId="user-1"
+        seenByCount={0}
         onEdit={vi.fn()}
         onDelete={vi.fn()}
       />,
@@ -69,6 +70,7 @@ describe("ChatPanel", () => {
       <ChatPanel
         messages={[messages[0]]}
         myId="user-1"
+        seenByCount={0}
         onEdit={vi.fn()}
         onDelete={vi.fn()}
       />,
@@ -78,6 +80,7 @@ describe("ChatPanel", () => {
       <ChatPanel
         messages={messages}
         myId="user-1"
+        seenByCount={0}
         onEdit={vi.fn()}
         onDelete={vi.fn()}
       />,
